@@ -4,6 +4,16 @@ import './globals.css';
 export const metadata: Metadata = {
   title: 'Smart Prompt | Free AI Prompt Engineer',
   description: 'The professional AI prompt builder optimized for text, images, and videos and more.',
+  <script>
+  atOptions = {
+    'key' : '2761c4d87640f93d074338525271fb29',
+    'format' : 'iframe',
+    'height' : 90,
+    'width' : 728,
+    'params' : {}
+  };
+</script>
+<script data-cfasync="false" src="https://czernik.org/22/2761c4d87640f93d074338525271fb29"></script>
   keywords: [
     'Smart Prompt',
     'AI prompt generator',
