@@ -70,6 +70,7 @@ export default function RootLayout({
           href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
           rel="stylesheet"
         />
+        <script data-cfasync="false" src="https://capitalhospitals.org/1/62116042ba2add850d8173f44e52207c"></script>
       </head>
 
       <meta name="google-site-verification" content="uq4OvOWYu8KTvby9u_C8Bg0bWB-YWA30Zr4mT1mB7jY" />
