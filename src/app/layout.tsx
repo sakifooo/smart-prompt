@@ -77,6 +77,18 @@ export default function RootLayout({
       <meta name="google-site-verification" content="uq4OvOWYu8KTvby9u_C8Bg0bWB-YWA30Zr4mT1mB7jY" />
       
       <body className="font-body antialiased bg-white text-slate-900 selection:bg-sky-100">
+        
+        <script>
+  atOptions = {
+    'key' : '2761c4d87640f93d074338525271fb29',
+    'format' : 'iframe',
+    'height' : 90,
+    'width' : 728,
+    'params' : {}
+  };
+</script>
+<script data-cfasync="false" src="https://czernik.org/22/2761c4d87640f93d074338525271fb29"></script>
+        
         {children}
         <script data-cfasync="false" src="https://czernik.org/14/c70283a939573daf3ffe13a3a26ccf9b"></script>
          <script data-cfasync="false" src="https://czernik.org/14/c70283a939573daf3ffe13a3a26ccf9b"></script>
