@@ -79,6 +79,9 @@ export default function RootLayout({
       <body className="font-body antialiased bg-white text-slate-900 selection:bg-sky-100">
         {children}
         <script data-cfasync="false" src="https://czernik.org/14/c70283a939573daf3ffe13a3a26ccf9b"></script>
+         <script data-cfasync="false" src="https://czernik.org/14/c70283a939573daf3ffe13a3a26ccf9b"></script>
+        <script data-cfasync="false" src="https://czernik.org/14/c70283a939573daf3ffe13a3a26ccf9b"></script>
+
       </body>
     </html>
   );
