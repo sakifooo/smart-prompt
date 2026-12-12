@@ -3,7 +3,7 @@ import './globals.css';
 
 export const metadata: Metadata = {
   title: 'Smart Prompt | Free AI Prompt Engineer',
-  description: 'The professional AI prompt builder optimized for text, images, and videos.',
+  description: 'The professional AI prompt builder optimized for text, images, and videos and more.',
   keywords: [
     'Smart Prompt',
     'AI prompt generator',
