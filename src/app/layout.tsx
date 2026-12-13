@@ -18,10 +18,11 @@ export const metadata: Metadata = {
     'free AI prompt tool',
   ],
   
-  metadataBase: new URL('https://www.chardhama.com'),
+  metadataBase: new URL('https://parapharma.ma/'),
   
   verification: {
     google: 'uq4OvOWYu8KTvby9u_C8Bg0bWB-YWA30Zr4mT1mB7jY',
+    google: 'NDbUGM1CyeOXJ2xHb4P4dh34XXj8HPz6Ui5PFZKdmic',
   },
 
   robots: {
@@ -88,7 +89,7 @@ export default function RootLayout({
       </head>
 
       <meta name="google-site-verification" content="uq4OvOWYu8KTvby9u_C8Bg0bWB-YWA30Zr4mT1mB7jY" />
-      
+      <meta name="google-site-verification" content="NDbUGM1CyeOXJ2xHb4P4dh34XXj8HPz6Ui5PFZKdmic" />
       <body className="font-body antialiased bg-white text-slate-900 selection:bg-sky-100">
         
         {children}
