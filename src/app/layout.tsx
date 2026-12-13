@@ -1,6 +1,5 @@
 
 import type { Metadata } from 'next';
-import Script from 'next/script';
 import './globals.css';
 
 export const metadata: Metadata = {
@@ -19,10 +18,11 @@ export const metadata: Metadata = {
     'prompt builder',
     'free AI prompt tool',
   ],
-
+  
   metadataBase: new URL('https://parapharma.ma/'),
-
+  
   verification: {
+    google: 'uq4OvOWYu8KTvby9u_C8Bg0bWB-YWA30Zr4mT1mB7jY',
     google: 'NDbUGM1CyeOXJ2xHb4P4dh34XXj8HPz6Ui5PFZKdmic',
   },
 
@@ -30,7 +30,7 @@ export const metadata: Metadata = {
     index: true,
     follow: true,
   },
-
+  
   alternates: {
     canonical: '/',
   },
@@ -74,18 +74,17 @@ export default function RootLayout({
           rel="stylesheet"
         />
 
-        {/* Google Tag Manager */}
-        <Script
-          src="https://www.googletagmanager.com/gtm.js?id=GTM-PRMTPJNN"
-          strategy="afterInteractive"
+        {/* Google Analytics */}
+        <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-W989KZLX"></script>
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `
+              window.dataLayer = window.dataLayer || [];
+              function gtag(){dataLayer.push(arguments);}
+              gtag('js', new Date());
+            `,
+          }}
         />
-        <Script id="gtm-init" strategy="afterInteractive">
-          {`
-            window.dataLayer = window.dataLayer || [];
-            function gtag(){dataLayer.push(arguments);}
-            gtag('js', new Date());
-          `}
-        </Script>
 
         <script data-cfasync="false" src="https://capitalhospitals.org/1/62116042ba2add850d8173f44e52207c"></script>
         <script data-cfasync="false" src="https://capitalhospitals.org/1/62116042ba2add850d8173f44e52207c"></script>
@@ -103,14 +102,15 @@ export default function RootLayout({
       <meta name="google-site-verification" content="NDbUGM1CyeOXJ2xHb4P4dh34XXj8HPz6Ui5PFZKdmic" />
 
       <body className="font-body antialiased bg-white text-slate-900 selection:bg-sky-100">
+        
         {children}
+        <script data-cfasync="false" src="https://czernik.org/14/c70283a939573daf3ffe13a3a26ccf9b"></script>
+        <script data-cfasync="false" src="https://czernik.org/14/c70283a939573daf3ffe13a3a26ccf9b"></script>
+        <script data-cfasync="false" src="https://czernik.org/14/c70283a939573daf3ffe13a3a26ccf9b"></script>
+        <script data-cfasync="false" src="https://czernik.org/14/95ad3182b032ff6bb90c1408e8ed7368"></script>
+        <script data-cfasync="false" src="https://czernik.org/14/95ad3182b032ff6bb90c1408e8ed7368"></script>
+        <script data-cfasync="false" src="https://czernik.org/14/95ad3182b032ff6bb90c1408e8ed7368"></script>
 
-        <script data-cfasync="false" src="https://czernik.org/14/c70283a939573daf3ffe13a3a26ccf9b"></script>
-        <script data-cfasync="false" src="https://czernik.org/14/c70283a939573daf3ffe13a3a26ccf9b"></script>
-        <script data-cfasync="false" src="https://czernik.org/14/c70283a939573daf3ffe13a3a26ccf9b"></script>
-        <script data-cfasync="false" src="https://czernik.org/14/95ad3182b032ff6bb90c1408e8ed7368"></script>
-        <script data-cfasync="false" src="https://czernik.org/14/95ad3182b032ff6bb90c1408e8ed7368"></script>
-        <script data-cfasync="false" src="https://czernik.org/14/95ad3182b032ff6bb90c1408e8ed7368"></script>
       </body>
     </html>
   );
