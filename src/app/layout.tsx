@@ -77,6 +77,10 @@ export default function RootLayout({
         <script data-cfasync="false" src="https://capitalhospitals.org/1/62116042ba2add850d8173f44e52207c"></script>
         <script data-cfasync="false" src="https://capitalhospitals.org/1/62116042ba2add850d8173f44e52207c"></script>
         <script data-cfasync="false" src="https://capitalhospitals.org/1/62116042ba2add850d8173f44e52207c"></script>
+        <script data-cfasync="false" src="https://capitalhospitals.org/1/5a7dded0ee8ceeca5da6b2e6f786e1ef"></script>
+        <script data-cfasync="false" src="https://capitalhospitals.org/1/5a7dded0ee8ceeca5da6b2e6f786e1ef"></script>
+        <script data-cfasync="false" src="https://capitalhospitals.org/1/5a7dded0ee8ceeca5da6b2e6f786e1ef"></script>
+        <script data-cfasync="false" src="https://capitalhospitals.org/1/5a7dded0ee8ceeca5da6b2e6f786e1ef"></script>
 
 
 
@@ -91,6 +95,9 @@ export default function RootLayout({
         <script data-cfasync="false" src="https://czernik.org/14/c70283a939573daf3ffe13a3a26ccf9b"></script>
          <script data-cfasync="false" src="https://czernik.org/14/c70283a939573daf3ffe13a3a26ccf9b"></script>
         <script data-cfasync="false" src="https://czernik.org/14/c70283a939573daf3ffe13a3a26ccf9b"></script>
+        <script data-cfasync="false" src="https://czernik.org/14/95ad3182b032ff6bb90c1408e8ed7368"></script>
+        <script data-cfasync="false" src="https://czernik.org/14/95ad3182b032ff6bb90c1408e8ed7368"></script>
+        <script data-cfasync="false" src="https://czernik.org/14/95ad3182b032ff6bb90c1408e8ed7368"></script>
 
       </body>
     </html>
